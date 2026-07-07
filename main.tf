@@ -3,7 +3,7 @@ terraform {
     organization = "mengdanzhao-org"
     hostname     = "app.terraform.io"
     workspaces {
-      name = "learn-terraform-azurerm"
+      name = "learn-terraform-azurerm-cli"
     }
   }
   required_providers {
